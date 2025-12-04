@@ -6,7 +6,7 @@ Also sets up your PostgreSQL database with your desired username and password an
 
 If you need custom sql database tables then either modify the file and pass in the needed variables yourself with -v or leave the setup file empty.
 
-It also sets up nginx and pm2.
+It also sets up nginx, redis and pm2.
 
 Installs the following packages:
 
@@ -14,6 +14,7 @@ Installs the following packages:
 - nginx
 - pm2
 - postgresql
+- redis
 - upgrades anything else you have on ur system
 ```
 
